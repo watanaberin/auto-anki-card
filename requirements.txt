@@ -1,0 +1,9 @@
+# Core dependencies
+anthropic>=0.39.0
+python-dotenv>=1.0.0
+pyyaml>=6.0.1
+click>=8.1.7
+pandas>=2.0.0
+
+# Optional: for advanced text processing
+spacy>=3.7.0
